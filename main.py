@@ -1,4 +1,5 @@
-```python
-    def greet():
+
+def greet():
         print("Hello from Student A!")
-    ```
+    
+
